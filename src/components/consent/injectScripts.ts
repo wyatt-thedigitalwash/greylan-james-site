@@ -21,7 +21,8 @@ const TAGS: LabelTagConfig = {
   gtm: "GTM-PS6RRXKG",
   ga4: ["G-DMLPVHD2YG"],
   googleAds: ["AW-17574370157"],
-  metaPixels: ["1858545644702596"],
+  // Last ID is Greylan James's own pixel (added 2026-12-19).
+  metaPixels: ["1858545644702596", "2752027605237383"],
   tiktokPixel: "D26CTKBC77U110BN94C0",
 };
 
